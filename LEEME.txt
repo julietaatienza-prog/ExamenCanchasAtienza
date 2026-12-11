@@ -1,0 +1,9 @@
+EXAMEN - RESERVAS DE CANCHAS
+
+1. Copia esta carpeta (ExamenCanchas) al Escritorio. No trabajes desde el pendrive.
+2. Doble clic en iniciar.bat (la primera vez tarda unos minutos, no necesita internet).
+3. Se abren el frontend (http://localhost:3000) y Swagger (http://localhost:8000/docs).
+4. La consigna esta en ENUNCIADO.md (abrilo con VS Code).
+
+Si tu PostgreSQL no usa usuario postgres / clave postgres, cambiala en backend\.env
+y volve a correr iniciar.bat.

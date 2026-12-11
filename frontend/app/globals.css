@@ -1,0 +1,88 @@
+:root {
+  --fondo: #f6f7f9;
+  --superficie: #ffffff;
+  --texto: #1d2330;
+  --texto-suave: #5d6677;
+  --borde: #dfe3ea;
+  --primario: #1f7a4d;
+  --primario-hover: #18603c;
+  --peligro: #b42318;
+  --ok: #157347;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+a { color: var(--primario); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.contenedor { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+
+.barra { background: var(--superficie); border-bottom: 1px solid var(--borde); margin-bottom: 24px; }
+.barra-interior { display: flex; align-items: center; justify-content: space-between; height: 56px; gap: 16px; }
+.marca { font-weight: 600; font-size: 17px; }
+.barra nav { display: flex; gap: 20px; flex-wrap: wrap; }
+.barra nav a { color: var(--texto-suave); }
+.barra nav a:hover { color: var(--texto); text-decoration: none; }
+
+h1 { font-size: 22px; margin: 0 0 16px; }
+h2 { font-size: 17px; margin: 28px 0 12px; }
+
+.encabezado { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.encabezado h1 { margin: 0; }
+
+.panel { background: var(--superficie); border: 1px solid var(--borde); border-radius: 8px; padding: 20px; }
+
+.tabla-contenedor { overflow-x: auto; background: var(--superficie); border: 1px solid var(--borde); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--borde); white-space: nowrap; }
+th { font-weight: 600; color: var(--texto-suave); font-size: 13px; }
+tr:last-child td { border-bottom: none; }
+td.numero, th.numero { text-align: right; }
+.vacio { padding: 24px; color: var(--texto-suave); text-align: center; }
+
+form .campos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px 16px; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--texto-suave); }
+input, select {
+  font: inherit; color: var(--texto); background: var(--superficie);
+  border: 1px solid var(--borde); border-radius: 6px; padding: 8px 10px;
+}
+input:focus, select:focus { outline: 2px solid var(--primario); outline-offset: -1px; border-color: var(--primario); }
+.acciones { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+
+button, .boton {
+  font: inherit; border: 1px solid var(--primario); background: var(--primario); color: #fff;
+  padding: 8px 14px; border-radius: 6px; cursor: pointer; display: inline-block;
+}
+button:hover, .boton:hover { background: var(--primario-hover); text-decoration: none; }
+button:disabled { opacity: 0.6; cursor: default; }
+button.secundario { background: var(--superficie); color: var(--texto); border-color: var(--borde); }
+button.secundario:hover { background: var(--fondo); }
+button.peligro { background: var(--superficie); color: var(--peligro); border-color: var(--borde); }
+button.peligro:hover { background: #fdf0ef; }
+button.chico { padding: 4px 10px; font-size: 13px; }
+
+.aviso { padding: 10px 14px; border-radius: 6px; margin: 0 0 16px; border: 1px solid; }
+.aviso-error { color: var(--peligro); background: #fdf0ef; border-color: #f4c7c3; }
+.aviso-ok { color: var(--ok); background: #edf7f1; border-color: #bfe3cf; }
+
+.estado { font-size: 13px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--borde); }
+
+.filtros { display: flex; gap: 8px; align-items: center; }
+
+.datos { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px 24px; margin: 0; }
+.datos dt { font-size: 13px; color: var(--texto-suave); }
+.datos dd { margin: 2px 0 0; font-weight: 500; }
+
+.suave { color: var(--texto-suave); }
+.estado-confirmada { color: var(--ok); background: #edf7f1; border-color: #bfe3cf; }
+.estado-cancelada { color: var(--texto-suave); background: #f0f1f4; }
+label.check { flex-direction: row; align-items: center; gap: 8px; align-self: end; padding-bottom: 8px; color: var(--texto); }
